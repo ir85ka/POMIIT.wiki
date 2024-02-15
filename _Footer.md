@@ -1,1 +1,1 @@
-[https://github.com/ir85ka/POMIIT.wiki.git](Начало на страницата )![Markdown ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUMnhuetvXMu9xPd6Zh1kNlxnxVcNxY6_BcRknX_aOHO79K5XT3JDz8EPIkmuR_z6CnD4&usqp=CAU)
+![Markdown ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUMnhuetvXMu9xPd6Zh1kNlxnxVcNxY6_BcRknX_aOHO79K5XT3JDz8EPIkmuR_z6CnD4&usqp=CAU)
